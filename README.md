@@ -16,7 +16,7 @@
 
 ### 🚀 Executive Summary
 
-I am a Platform & DevOps Engineer currently operating enterprise collections platforms for a Tier-1 public-sector bank at **Sunfire Technologies**. My daily operations revolve around managing air-gapped **Red Hat OpenShift** clusters (zero internet egress), executing deterministic disaster recovery drills (ensuring RTO/RPO compliance), and enforcing zero-trust network policies. 
+I am a Platform & DevOps Engineer currently operating enterprise collections platforms for a Tier-1 public-sector bank at **Sunfire Technologies**. My daily operations revolve around managing air-gapped **Red Hat OpenShift** clusters (zero internet egress), executing deterministic disaster recovery drills (ensuring RTO/RPO compliance), and enforcing zero-trust network policies.
 
 Beyond enterprise infrastructure, I am deeply invested in AI-driven observability and community building. I co-organize **Grafana & Friends Mumbai** and **Cloud Native Mumbai**, driving technical empowerment across the cloud-native ecosystem.
 
@@ -30,6 +30,17 @@ Beyond enterprise infrastructure, I am deeply invested in AI-driven observabilit
 | **[terraform-cluster](https://github.com/iemafzalhassan/terraform-cluster)** | **Production AWS Cloud Platform:** Multi-AZ Amazon EKS Auto Mode setup with Karpenter dynamic scaling, IRSA least-privilege scoping, and AWS KMS envelope encryption. | AWS, EKS, Terraform, Karpenter |
 | **[EdgeOps](https://github.com/iemafzalhassan/EdgeOps)** | **Hybrid Multi-Arch Zero-Trust Mesh:** Connects ARM64 & x86_64 nodes via Flannel VXLAN and Tailscale WireGuard, secured with Cloudflare Tunnels and Keycloak 26 OIDC. | Tailscale, Keycloak, K8s, Cloudflare |
 | **[Kube-Telemetry-Stage](https://github.com/iemafzalhassan/Kube-Telemetry-Stage)** | **Observability & Gateway API:** Azure AKS deployment using Kubernetes Gateway API (Traefik v3 HTTPRoute splitting), Azure Workload Identity, and Argo CD GitOps. | Azure AKS, Traefik, Argo CD |
+
+---
+
+### 🌐 Open Source Contributions
+
+Merged pull requests across CNCF and cloud-native projects:
+- **[jaegertracing/jaeger](https://github.com/jaegertracing/jaeger)**
+- **[oras-project/oras-go](https://github.com/oras-project/oras-go)**
+- **[kestra-io/kestra](https://github.com/kestra-io/kestra)**
+- **[kyverno/website](https://github.com/kyverno/website)**
+- **[grafanamumbai/website](https://github.com/grafanamumbai/website)** & **[grafanamumbai/mumbai-local-ticketing](https://github.com/grafanamumbai/mumbai-local-ticketing)**
 
 ---
 
@@ -49,12 +60,13 @@ Beyond enterprise infrastructure, I am deeply invested in AI-driven observabilit
 
 ### 🏆 Certifications & Verification
 
-<!-- [![CKA](https://img.shields.io/badge/CKA-Certified_Kubernetes_Administrator-326CE5?style=for-the-badge&logo=cncf&logoColor=white)](#)  -->
-[![GitLab SA](https://img.shields.io/badge/GitLab-Solutions_Architect_Associate-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)](#) 
-[![GitHub Foundations](https://img.shields.io/badge/GitHub-Foundations_Certified-181717?style=for-the-badge&logo=github&logoColor=white)](#)
+[![LFS169: Introduction to GitOps](https://img.shields.io/badge/LFS169-Introduction_to_GitOps-003764?style=for-the-badge&logo=linuxfoundation&logoColor=white)](https://www.credly.com/badges/3a09b9f0-8a81-47cf-85b8-51952f892811)
+[![LFS158: Introduction to Kubernetes](https://img.shields.io/badge/LFS158-Introduction_to_Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://www.credly.com/badges/5e1ecf9d-97ac-4f48-9c04-882b9baa53ab)
+[![LFC102: Open Source Community](https://img.shields.io/badge/LFC102-Open_Source_Community-0094FF?style=for-the-badge&logo=linuxfoundation&logoColor=white)](https://www.credly.com/badges/dc39dbde-98b3-4b1e-a2d2-36d2e513f200)
+[![GitLab SA](https://img.shields.io/badge/GitLab-Solutions_Architect_Associate-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)](https://www.linkedin.com/in/iemafzalhassan/details/certifications/)
+[![GitHub Foundations](https://img.shields.io/badge/GitHub-Foundations_Certified-181717?style=for-the-badge&logo=github&logoColor=white)](https://www.linkedin.com/in/iemafzalhassan/details/certifications/)
 
 ---
-
 
 ### 🎤 Community Leadership
 
