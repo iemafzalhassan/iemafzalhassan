@@ -7,7 +7,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iemafzalhassan/)
 [![Topmate](https://img.shields.io/badge/Topmate-FF5722?style=for-the-badge&logo=topmate&logoColor=white)](https://topmate.io/iemafzalhassan)
-[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white)](https://portfolio.iemafzalhassan.tech)
+[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white)](https://iemafzalhassan.tech)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:iemafzalhassan@gmail.com)
 
 </div>
@@ -49,7 +49,7 @@ Beyond enterprise infrastructure, I am deeply invested in AI-driven observabilit
 
 ### 🏆 Certifications & Verification
 
-[![CKA](https://img.shields.io/badge/CKA-Certified_Kubernetes_Administrator-326CE5?style=for-the-badge&logo=cncf&logoColor=white)](#) 
+<!-- [![CKA](https://img.shields.io/badge/CKA-Certified_Kubernetes_Administrator-326CE5?style=for-the-badge&logo=cncf&logoColor=white)](#)  -->
 [![GitLab SA](https://img.shields.io/badge/GitLab-Solutions_Architect_Associate-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)](#) 
 [![GitHub Foundations](https://img.shields.io/badge/GitHub-Foundations_Certified-181717?style=for-the-badge&logo=github&logoColor=white)](#)
 
